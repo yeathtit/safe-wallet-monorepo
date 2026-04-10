@@ -38590,17 +38590,17 @@ __metadata:
   linkType: hard
 
 "react-server-dom-webpack@npm:~19.0.0":
-  version: 19.0.4
-  resolution: "react-server-dom-webpack@npm:19.0.4"
+  version: 19.0.5
+  resolution: "react-server-dom-webpack@npm:19.0.5"
   dependencies:
     acorn-loose: "npm:^8.3.0"
     neo-async: "npm:^2.6.1"
     webpack-sources: "npm:^3.2.0"
   peerDependencies:
-    react: ^19.0.4
-    react-dom: ^19.0.4
+    react: ^19.0.5
+    react-dom: ^19.0.5
     webpack: ^5.59.0
-  checksum: 10/33fd2a538aeb97e1911c18592fa5b47504ab6ab12182bacfbfcafb122f275f4855c55b56fc3f649dcedd62bb1aa6d34f07bc98fb8405ea1cb44f66079e0b0d1a
+  checksum: 10/7fc87429f2898ac01f33f6ff8a86c1a0ed94356199bb683c20187af902ea0f26f85a7b4e9b7942a45caabeacbc46a2eca901ddf22a96a2657cab976c01e6d74c
   languageName: node
   linkType: hard
 
